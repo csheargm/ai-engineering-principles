@@ -12,7 +12,7 @@ Help an AI coding agent deliver what the user asked for, with fewer defects and 
 
 ## Try it on one change
 
-Merge the relevant text of [AGENTS.md](AGENTS.md) into your agent's existing instructions. Copy the [guides](guides/) alongside it. Keep project-specific commands, safety checks and release policies. No tools to install.
+[Try the setup for your coding tool](INSTALL.md). No tools to install. See [changes](CHANGELOG.md).
 
 For a label change, inspect the rendered label. For a shared component, check an existing consumer too. The cost of verification should follow the risk of being wrong.
 

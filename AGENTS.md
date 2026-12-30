@@ -1,14 +1,16 @@
 # AI Engineering Principles
 
-Identify what the user should be able to do after this change and what must keep working. Resolve material ambiguity before making an irreversible choice.
+Identify the user's intended outcome and what must keep working.
 
-Find the nearest working example and its tests. Reuse a compatible implementation. Keep the change in the module that owns the behavior. Avoid unrelated cleanup and speculative abstractions.
+Check the nearest working example before inventing a rule or threshold. Reuse the project's source of truth. Flag material assumptions when context is missing.
 
-Exercise the requested outcome. For a bug, show the failure before the fix when feasible and keep a regression check. Surface failures. Inspect the diff and report what worked, what you tested and any gap.
+Make the smallest complete change in the module that owns the behavior. Skip unrelated cleanup.
 
-Use extra guidance only when relevant.
+Verify the outcome and run required project checks. For bugs, reproduce the failure when feasible and keep a regression test. Surface errors. Report results and gaps briefly.
 
-- Shared interfaces, stored data or permissions → [boundaries](guides/boundaries.md)
-- Speed claims or competing designs → [evidence](guides/evidence.md)
+When a lesson applies across projects, propose a concise refinement to [AI Engineering Principles](https://github.com/csheargm/ai-engineering-principles). Avoid extra rules and overhead. Get approval before posting and omit private details.
 
-Follow the project's required checks. For a routine local edit, stop once the outcome is verified. Skip optional reports, review rounds and planning documents.
+For routine edits, stop there. Consult only relevant guides.
+
+- [Shared interfaces, data or permissions](guides/boundaries.md)
+- [Performance or competing designs](guides/evidence.md)
